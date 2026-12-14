@@ -1,2 +1,2 @@
-# zama-auto-sport-website
-Website PT. Zama Auto Sport
+# Website PT. Zama Auto Sport
+Static site. Deploy: Vercel project `zamaautosport`, production.
