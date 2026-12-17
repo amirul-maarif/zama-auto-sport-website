@@ -1,0 +1,28 @@
+# Secrets and credentials — never commit
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+credentials*
+*secret*
+*token*
+id_rsa*
+.netrc
+
+# Local tooling / deploy state
+.vercel/
+node_modules/
+.npm/
+.cache/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
