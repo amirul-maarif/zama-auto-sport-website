@@ -1,232 +1,182 @@
 <!DOCTYPE html>
-<html lang="id">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PT. Zama Auto Sport | Kontraktor & Supplier Fasilitas Olahraga</title>
-<meta name="description" content="PT. Zama Auto Sport — kontraktor dan supplier fasilitas olahraga: lapangan bola rumput sintetis infil & non-infil, pagar dan jaring pengaman, screen net padel, dan pekerjaan sipil pendukung lapangan.">
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PT. Zama Auto Sport — Kontraktor & Supplier Lapangan Olahraga</title>
+<meta name="description" content="PT. Zama Auto Sport: pembangunan dan renovasi lapangan sepak bola, futsal, basket, padel, mini soccer, tenis, badminton, pickleball, atletik, multiuse, dan playground.">
+<link rel="canonical" href="https://zamaautosport.vercel.app/">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta property="og:title" content="PT. Zama Auto Sport — Sport Contractor and Supplier">
+<meta property="og:description" content="Kontraktor dan supplier lapangan olahraga: padel, basket, futsal, mini soccer, multiuse, playground, dan katalog produk.">
+<meta property="og:image" content="https://zamaautosport.vercel.app/assets/hero-padel.jpg">
 <style>
-:root{--navy:#07182b;--navy2:#0b2745;--green:#16a34a;--lime:#a3e635;--yellow:#facc15;--ink:#0f172a;--mut:#475569;--bg:#f6f8f7;--card:#fff;--line:#e2e8f0;--r:18px}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
-a{color:inherit;text-decoration:none}
-img,svg{display:block;max-width:100%}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;z-index:50;background:rgba(7,24,43,.94);backdrop-filter:blur(8px);color:#fff}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
-.logo{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.02em}
-.logo-mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--green),var(--lime));display:grid;place-items:center;color:var(--navy);font-size:20px;font-weight:900}
-.logo small{display:block;font-weight:500;color:#cbd5e1;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
-.menu{display:none;gap:26px;font-weight:600;font-size:15px}
-.menu a:hover{color:var(--lime)}
-.btn{display:inline-flex;align-items:center;gap:8px;background:var(--yellow);color:#111827;font-weight:800;padding:12px 20px;border-radius:999px;border:2px solid transparent;transition:.2s}
-.btn:hover{transform:translateY(-1px)}
-.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
-.btn.green{background:var(--green);color:#fff}
-.hero{background:radial-gradient(900px 500px at 85% -10%,#14532d 0,transparent 60%),linear-gradient(160deg,var(--navy) 0,var(--navy2) 55%,#052e22 100%);color:#fff;overflow:hidden}
-.hero-grid{display:grid;gap:36px;padding:56px 0 64px;align-items:center}
-.eyebrow{display:inline-block;background:rgba(163,230,53,.15);color:var(--lime);border:1px solid rgba(163,230,53,.4);padding:6px 14px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-h1{font-size:clamp(32px,6vw,56px);line-height:1.12;margin:18px 0 16px;font-weight:900}
-h1 .hl{color:var(--lime)}
-.lead{color:#dbe7f3;font-size:clamp(16px,2.4vw,19px);max-width:560px}
-.cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
-.hero-points{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;color:#cbd5e1;font-size:14px;font-weight:600}
-.hero-points span::before{content:"✓ ";color:var(--lime);font-weight:900}
-.hero-art{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:14px}
-.hero-art figcaption{font-size:12px;color:#94a3b8;padding:10px 4px 2px}
-section{padding:64px 0}
-.sec-head{max-width:720px;margin-bottom:36px}
-.sec-head .eyebrow{background:#ecfccb;color:#3f6212;border-color:#bef264}
-h2{font-size:clamp(26px,4.4vw,40px);line-height:1.18;font-weight:900;margin:14px 0 10px}
-.sec-head p{color:var(--mut);font-size:17px}
-.grid{display:grid;gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;transition:.2s}
-.card:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(15,23,42,.09);border-color:#bbf7d0}
-.card .ico{width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#dcfce7,#ecfccb);display:grid;place-items:center;font-size:26px;margin-bottom:16px}
-.card h3{font-size:19px;margin-bottom:8px}
-.card p{color:var(--mut);font-size:15px}
-.card ul{margin:12px 0 0 18px;color:var(--mut);font-size:14px}
-.process{background:var(--navy);color:#fff}
-.process .sec-head p{color:#cbd5e1}
-.steps{display:grid;gap:18px}
-.step{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:26px}
-.step .num{font-size:40px;font-weight:900;color:transparent;-webkit-text-stroke:2px var(--lime);line-height:1}
-.step h3{margin:14px 0 8px;font-size:19px}
-.step p{color:#cbd5e1;font-size:15px}
-.gallery{display:grid;gap:18px}
-.gitem{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#fff}
-.gitem figcaption{padding:14px 18px;font-size:14px;color:var(--mut)}
-.gitem figcaption b{color:var(--ink);display:block;font-size:16px}
-.cta-band{background:linear-gradient(120deg,#14532d,var(--green));color:#fff;border-radius:26px;padding:40px 28px;display:grid;gap:22px;align-items:center}
-.cta-band h2{margin:0 0 8px}
-.cta-band p{color:#dcfce7;max-width:620px}
-.contact-grid{display:grid;gap:18px}
-.contact-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px}
-.contact-card h3{margin-bottom:10px}
-.contact-card p,.contact-card a{color:var(--mut);font-size:15px}
-.contact-card a{font-weight:700;color:var(--green)}
-footer{background:var(--navy);color:#94a3b8;padding:36px 0 96px;font-size:14px}
-footer .wrap{display:grid;gap:14px}
-footer b{color:#fff}
-.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;background:#22c55e;color:#fff;font-weight:800;padding:14px 20px;border-radius:999px;box-shadow:0 12px 28px rgba(0,0,0,.28)}
-@media(min-width:760px){
- .menu{display:flex}
- .hero-grid{grid-template-columns:1.05fr .95fr;padding:76px 0 84px}
- .grid{grid-template-columns:repeat(3,1fr)}
- .steps{grid-template-columns:repeat(4,1fr)}
- .gallery{grid-template-columns:repeat(3,1fr)}
- .cta-band{grid-template-columns:1.4fr auto;padding:48px}
- .contact-grid{grid-template-columns:repeat(3,1fr)}
- footer{padding-bottom:36px}
-}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-</style>
-</head>
-<body>
-<header>
- <div class="wrap nav">
-  <a class="logo" href="#atas"><span class="logo-mark">Z</span><span>PT. ZAMA AUTO SPORT<small>Sport Contractor &amp; Supplier</small></span></a>
-  <nav class="menu">
-   <a href="#layanan">Layanan</a><a href="#proses">Proses Kerja</a><a href="#galeri">Galeri</a><a href="#kontak">Kontak</a>
-  </nav>
-  <a class="btn" href="https://wa.me/6281295148540?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20ingin%20konsultasi%20pembuatan%20fasilitas%20olahraga." target="_blank" rel="noopener">WhatsApp</a>
- </div>
-</header>
+:root{--ink:#12211a;--green:#0b6e3f;--green2:#084d2c;--lime:#9be15d;--orange:#f26522;--bg:#f6f8f3;--card:#fff;--muted:#5b6b60}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:inherit}img{max-width:100%;display:block}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:3px solid var(--lime)}
+.nav{max-width:1180px;margin:auto;display:flex;align-items:center;gap:14px;padding:8px 18px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;line-height:1.1}
+.brand img{height:52px;width:auto}.brand small{display:block;font-weight:600;color:var(--green);letter-spacing:.04em}
+nav.links{margin-left:auto;display:flex;gap:18px;font-weight:600}nav.links a{text-decoration:none}nav.links a:hover{color:var(--green)}
+.hero{position:relative;color:#fff;background:#07150e}
+.hero img.bg{width:100%;height:min(86vh,680px);object-fit:cover;opacity:.62}
+.hero-in{position:absolute;inset:0;display:flex;align-items:center}
+.wrap{max-width:1180px;margin:auto;padding:0 18px;width:100%}
+.eyebrow{display:inline-block;background:var(--orange);padding:5px 12px;border-radius:999px;font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase}
+h1{font-size:clamp(2rem,5.4vw,3.7rem);line-height:1.05;margin:16px 0 12px;max-width:760px}
+.hero p{font-size:clamp(1rem,2vw,1.2rem);max-width:680px;margin:0 0 22px}
+.btn{display:inline-block;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:800;border:2px solid transparent}
+.btn.wa{background:#25d366;color:#06351a}.btn.wa.alt{background:#fff;color:var(--green2);border-color:#25d366}
+.btn.ghost{border-color:#fff;color:#fff;margin-left:8px}
+.wa-pair{display:flex;gap:10px;flex-wrap:wrap}.wa-pair.small .btn{padding:8px 13px;font-size:.9rem}
+section{padding:64px 0}.sec-head{max-width:760px;margin-bottom:28px}
+h2{font-size:clamp(1.6rem,3.4vw,2.4rem);margin:0 0 10px;line-height:1.15}
+.sec-head p{color:var(--muted);margin:0}
+.strip{background:var(--green2);color:#fff;padding:22px 0}
+.strip .wrap{display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.svc{background:var(--card);border-radius:16px;padding:22px;border-top:5px solid var(--lime);box-shadow:0 4px 18px rgba(10,40,25,.07)}
+.svc h3{margin:0 0 8px}.svc p{margin:0;color:var(--muted)}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:22px}
+.filters button{border:2px solid var(--green);background:#fff;color:var(--green2);padding:8px 16px;border-radius:999px;font-weight:700;cursor:pointer;font-size:.95rem}
+.filters button.active{background:var(--green);color:#fff}
+.card{background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 4px 18px rgba(10,40,25,.09);display:flex;flex-direction:column}
+.card img{height:210px;width:100%;object-fit:cover}
+.card-body{padding:16px}.card-body h3{margin:6px 0 8px;font-size:1.05rem;line-height:1.3}
+.tag{background:#e7f5dc;color:var(--green2);font-size:.78rem;font-weight:800;padding:3px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.05em}
+.muted{color:var(--muted);margin:0 0 10px}
+.about{background:#0c2418;color:#eef6ee}
+.about .sec-head p{color:#bcd4c2}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.panel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:22px}
+.panel h3{color:var(--lime);margin-top:0}.panel ul{margin:0;padding-left:19px}.panel li{margin-bottom:7px}
+.process{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:step}
+.step{background:#fff;border-radius:16px;padding:22px;box-shadow:0 4px 18px rgba(10,40,25,.07)}
+.step b.num{display:inline-flex;width:38px;height:38px;border-radius:50%;background:var(--orange);color:#fff;align-items:center;justify-content:center;font-size:1.1rem}
+.contact{background:linear-gradient(135deg,var(--green),var(--green2));color:#fff;border-radius:22px;padding:34px}
+.contact a{color:#fff}.admins{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:20px 0}
+.admin{background:rgba(255,255,255,.1);border-radius:16px;padding:20px}.admin .btn{margin-top:10px}
+footer{background:#07150e;color:#cfe0d3;padding:34px 0 96px}footer .wrap{display:flex;gap:26px;flex-wrap:wrap;justify-content:space-between}
+.float-wa{position:fixed;right:14px;bottom:14px;z-index:60;display:flex;flex-direction:column;gap:8px}
+.float-wa a{background:#25d366;color:#06351a;font-weight:800;text-decoration:none;padding:11px 17px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.28);text-align:center}
+.float-wa a.alt{background:#128c4b;color:#fff}
+@media(max-width:760px){nav.links{display:none}.hero img.bg{height:78vh}.btn.ghost{margin:10px 0 0}.contact{padding:24px}}
+</style></head><body>
+<header><div class="nav">
+<a class="brand" href="#"><img src="assets/logo.png" alt="Logo PT. Zama Auto Sport"><span>PT. ZAMA AUTO SPORT<small>Sport Contractor &amp; Supplier</small></span></a>
+<nav class="links"><a href="#layanan">Layanan</a><a href="#portofolio">Portofolio</a><a href="#katalog">Katalog</a><a href="#tentang">Tentang Kami</a><a href="#kontak">Kontak</a></nav>
+</div></header>
 
-<main id="atas">
- <div class="hero">
-  <div class="wrap hero-grid">
-   <div>
-    <span class="eyebrow">Kontraktor &amp; Supplier Fasilitas Olahraga</span>
-    <h1>Lapangan olahraga dibangun rapi, <span class="hl">dari survei sampai serah terima.</span></h1>
-    <p class="lead">PT. Zama Auto Sport menangani pembangunan dan renovasi lapangan bola rumput sintetis, pagar dan jaring pengaman, screen net padel, serta pekerjaan sipil pendukung lapangan.</p>
-    <div class="cta-row">
-     <a class="btn" href="https://wa.me/6281295148540?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20ingin%20konsultasi%20dan%20minta%20RAB%20fasilitas%20olahraga." target="_blank" rel="noopener">Konsultasi &amp; Minta RAB</a>
-     <a class="btn ghost" href="#layanan">Lihat Layanan</a>
-    </div>
-    <div class="hero-points"><span>Rumput sintetis infil &amp; non-infil</span><span>Pagar &amp; jaring pengaman</span><span>RAB jelas per item</span></div>
-   </div>
-   <figure class="hero-art">
-    <svg viewBox="0 0 640 420" role="img" aria-label="Ilustrasi lapangan bola rumput sintetis dengan pagar jaring pengaman">
-     <defs>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2745"/><stop offset="1" stop-color="#14532d"/></linearGradient>
-      <linearGradient id="pitch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22c55e"/><stop offset="1" stop-color="#15803d"/></linearGradient>
-     </defs>
-     <rect width="640" height="420" rx="16" fill="url(#sky)"/>
-     <g stroke="rgba(255,255,255,.28)" stroke-width="1">
-      <path d="M40 60 H600 M40 100 H600 M40 140 H600"/><path d="M90 40 V170 M180 40 V170 M270 40 V170 M360 40 V170 M450 40 V170 M540 40 V170"/>
-     </g>
-     <rect x="40" y="40" width="560" height="130" fill="none" stroke="#e2e8f0" stroke-width="4"/>
-     <polygon points="60,400 580,400 520,190 120,190" fill="url(#pitch)"/>
-     <g fill="rgba(255,255,255,.10)"><polygon points="140,400 220,400 205,190 165,190"/><polygon points="300,400 380,400 365,190 325,190"/><polygon points="460,400 540,400 500,190 465,190"/></g>
-     <g fill="none" stroke="#fff" stroke-width="4">
-      <polygon points="95,385 545,385 505,205 135,205"/>
-      <line x1="320" y1="205" x2="320" y2="385"/>
-      <ellipse cx="320" cy="295" rx="72" ry="34"/>
-      <polygon points="205,385 435,385 420,320 220,320"/>
-     </g>
-     <circle cx="320" cy="295" r="7" fill="#fff"/>
-     <g><circle cx="430" cy="345" r="17" fill="#fff"/><path d="M430 332 l8 9 -5 11 h-10 l-5 -11 z" fill="#0f172a"/></g>
-     <g fill="#facc15"><rect x="70" y="24" width="10" height="10" rx="2"/><rect x="560" y="24" width="10" height="10" rx="2"/></g>
-    </svg>
-    <figcaption>Ilustrasi lapangan rumput sintetis dengan pagar jaring pengaman.</figcaption>
-   </figure>
-  </div>
- </div>
+<div class="hero"><img class="bg" src="assets/hero-padel.jpg" alt="Lapangan Padel Jakarta Utara hasil pengerjaan PT. Zama Auto Sport">
+<div class="hero-in"><div class="wrap">
+<span class="eyebrow">Kontraktor &amp; Supplier Lapangan Olahraga</span>
+<h1>Bangun Lapangan Olahraga Berkualitas, dari Desain sampai Serah Terima</h1>
+<p>Sepak bola, futsal, basket, padel, mini soccer, tenis, badminton, pickleball, atletik, multiuse, hingga playground — dikerjakan dengan material berkualitas, presisi, dan ketepatan waktu.</p>
+<div class="wa-pair"><a class="btn wa" href="https://wa.me/6281295148540?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20konsultasi%20pembuatan/renovasi%20lapangan%20olahraga." target="_blank" rel="noopener">Chat Admin 1</a><a class="btn wa alt" href="https://wa.me/6289687266695?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20konsultasi%20pembuatan/renovasi%20lapangan%20olahraga." target="_blank" rel="noopener">Chat Admin 2</a></div>
+<p style="margin-top:14px;font-size:.98rem">Admin 1: 0812-9514-8540 &nbsp;•&nbsp; Admin 2: 0896-8726-6695</p>
+</div></div></div>
 
- <section id="layanan">
-  <div class="wrap">
-   <div class="sec-head">
-    <span class="eyebrow">Layanan</span>
-    <h2>Satu tim untuk lapangan dan pengamannya</h2>
-    <p>Kebutuhan lapangan dibahas dari kondisi lokasi, pilihan material, sampai rincian biaya per item dalam RAB — supaya ruang lingkup pekerjaan jelas sejak awal.</p>
-   </div>
-   <div class="grid">
-    <article class="card"><div class="ico">⚽</div><h3>Lapangan Bola Rumput Sintetis</h3><p>Pembangunan dan renovasi lapangan bola dengan rumput sintetis sistem infil maupun non-infil, disesuaikan dengan kebutuhan pemakaian.</p><ul><li>Pilihan infil: rubber &amp; pasir silica</li><li>Pilihan non-infil</li><li>Lem dan seaming tape sambungan</li></ul></article>
-    <article class="card"><div class="ico">🧵</div><h3>Pemasangan Rumput Sintetis</h3><p>Jasa pemasangan rumput sintetis termasuk penyambungan antarlembar dan perapian area lapangan.</p><ul><li>Pengukuran area</li><li>Penyambungan dan pengeleman</li><li>Pengisian infil bila dipilih</li></ul></article>
-    <article class="card"><div class="ico">🥅</div><h3>Pagar &amp; Jaring Pengaman</h3><p>Pagar lapangan dan jaring pengaman keliling untuk menjaga bola tetap di area permainan.</p><ul><li>Tiang dan rangka pagar</li><li>Jaring pengaman keliling</li><li>Pengecatan rangka</li></ul></article>
-    <article class="card"><div class="ico">🎾</div><h3>Screen Net Padel</h3><p>Pemasangan screen net untuk lapangan padel dengan tinggi dan bentang mengikuti ukuran lapangan.</p><ul><li>Rangka penopang</li><li>Net pengaman</li><li>Penyesuaian tinggi pagar</li></ul></article>
-    <article class="card"><div class="ico">🔧</div><h3>Penggantian Jaring Pelindung</h3><p>Penggantian jaring pelindung yang rusak, termasuk jaring bagian atas lapangan, diikatkan kembali ke rangka yang ada.</p><ul><li>Pemeriksaan kondisi jaring lama</li><li>Pengukuran kebutuhan jaring baru</li><li>Pemasangan dan pengikatan</li></ul></article>
-    <article class="card"><div class="ico">🏗️</div><h3>Pekerjaan Sipil Pendukung</h3><p>Pekerjaan sipil yang menunjang lapangan, seperti pondasi tiang pagar dan persiapan area kerja.</p><ul><li>Galian dan cor pondasi tiang</li><li>Persiapan dasar area</li><li>Mobilisasi material dan alat</li></ul></article>
-   </div>
-  </div>
- </section>
+<div class="strip"><div class="wrap"><span>Padel</span><span>Basket &amp; 3x3</span><span>Mini Soccer &amp; Futsal</span><span>Multiuse</span><span>Badminton &amp; Pickleball</span><span>Playground</span><span>Atap &amp; Pagar Lapangan</span></div></div>
 
- <section class="process" id="proses">
-  <div class="wrap">
-   <div class="sec-head">
-    <span class="eyebrow">Proses Kerja</span>
-    <h2>Jelas di awal, rapi di akhir</h2>
-    <p>Setiap pekerjaan dimulai dari kondisi nyata di lokasi dan rincian tertulis, bukan perkiraan global.</p>
-   </div>
-   <div class="steps">
-    <div class="step"><div class="num">01</div><h3>Survei &amp; Konsultasi</h3><p>Ukuran area, kondisi dasar, dan kebutuhan pemakaian dibahas langsung, termasuk pilihan infil atau non-infil.</p></div>
-    <div class="step"><div class="num">02</div><h3>RAB Per Item</h3><p>Volume, satuan, dan harga satuan dirinci per item pekerjaan sehingga total biaya mudah diperiksa.</p></div>
-    <div class="step"><div class="num">03</div><h3>Pelaksanaan</h3><p>Material dan pekerjaan lapangan dijalankan sesuai ruang lingkup yang disepakati dalam RAB.</p></div>
-    <div class="step"><div class="num">04</div><h3>Serah Terima</h3><p>Hasil pekerjaan diperiksa bersama sebelum lapangan digunakan.</p></div>
-   </div>
-  </div>
- </section>
+<section id="layanan"><div class="wrap">
+<div class="sec-head"><h2>Layanan Kami</h2><p>Pembangunan dan renovasi lapangan olahraga untuk sekolah, kampus, mall, komunitas, dan masyarakat umum, termasuk konsultasi desain, pemilihan bahan, dan pemeliharaan jangka panjang.</p></div>
+<div class="grid"><article class="svc"><h3>Sepak Bola & Mini Soccer</h3><p>Lapangan rumput sintetis untuk sepak bola dan mini soccer, termasuk gawang dan pagar pengaman.</p></article>
+<article class="svc"><h3>Futsal</h3><p>Pembangunan dan renovasi lapangan futsal indoor maupun outdoor.</p></article>
+<article class="svc"><h3>Basket & 3x3</h3><p>Lapangan basket full court, 3x3, rooftop, vinyl type wood, dan ring permanen.</p></article>
+<article class="svc"><h3>Padel</h3><p>Lapangan padel lengkap dengan struktur, kaca, jaring, dan rumput sintetis.</p></article>
+<article class="svc"><h3>Tenis, Badminton & Pickleball</h3><p>Permukaan lapangan raket dengan finishing Flexypave dan vinyl badminton.</p></article>
+<article class="svc"><h3>Atletik & Multiuse</h3><p>Lapangan multifungsi untuk sekolah, kampus, dan komunitas.</p></article>
+<article class="svc"><h3>Playground & EPDM</h3><p>Area bermain anak dengan lantai EPDM rubber dan unit playground.</p></article>
+<article class="svc"><h3>Atap, Pagar & Jaring</h3><p>Atap lapangan tiang besi WF, pagar kawat harmonika, dan jaring pengaman.</p></article>
+<article class="svc"><h3>Konsultasi & Pemeliharaan</h3><p>Konsultasi desain, pemilihan bahan, serta pemeliharaan jangka panjang.</p></article></div>
+</div></section>
 
- <section id="galeri">
-  <div class="wrap">
-   <div class="sec-head">
-    <span class="eyebrow">Galeri Ilustrasi</span>
-    <h2>Gambaran jenis pekerjaan kami</h2>
-    <p>Gambar di bawah adalah ilustrasi jenis pekerjaan, bukan foto proyek tertentu.</p>
-   </div>
-   <div class="gallery">
-    <figure class="gitem">
-     <svg viewBox="0 0 400 240" role="img" aria-label="Ilustrasi lapangan bola rumput sintetis"><rect width="400" height="240" fill="#14532d"/><polygon points="30,225 370,225 330,70 70,70" fill="#22c55e"/><g fill="rgba(255,255,255,.12)"><polygon points="100,225 150,225 140,70 115,70"/><polygon points="210,225 260,225 245,70 220,70"/></g><g fill="none" stroke="#fff" stroke-width="3"><polygon points="55,212 345,212 318,84 82,84"/><line x1="200" y1="84" x2="200" y2="212"/><ellipse cx="200" cy="148" rx="46" ry="22"/></g></svg>
-     <figcaption><b>Lapangan rumput sintetis</b>Sistem infil atau non-infil sesuai kebutuhan.</figcaption>
-    </figure>
-    <figure class="gitem">
-     <svg viewBox="0 0 400 240" role="img" aria-label="Ilustrasi pagar dan jaring pengaman lapangan"><rect width="400" height="240" fill="#0b2745"/><rect y="190" width="400" height="50" fill="#15803d"/><g stroke="rgba(255,255,255,.35)"><path d="M30 40 H370 M30 75 H370 M30 110 H370 M30 145 H370"/><path d="M70 30 V190 M130 30 V190 M200 30 V190 M270 30 V190 M330 30 V190"/></g><g stroke="#e2e8f0" stroke-width="6"><line x1="30" y1="30" x2="30" y2="190"/><line x1="200" y1="30" x2="200" y2="190"/><line x1="370" y1="30" x2="370" y2="190"/><line x1="30" y1="32" x2="370" y2="32"/></g><circle cx="300" cy="165" r="14" fill="#fff"/><path d="M300 154 l7 8 -4 9 h-8 l-4 -9z" fill="#0f172a"/></svg>
-     <figcaption><b>Pagar &amp; jaring pengaman</b>Menjaga bola tetap di dalam area lapangan.</figcaption>
-    </figure>
-    <figure class="gitem">
-     <svg viewBox="0 0 400 240" role="img" aria-label="Ilustrasi screen net padel"><rect width="400" height="240" fill="#164e63"/><polygon points="40,225 360,225 320,110 80,110" fill="#0e7490"/><g stroke="rgba(255,255,255,.4)"><path d="M60 45 H340 M60 75 H340"/><path d="M110 35 V115 M200 35 V115 M290 35 V115"/></g><rect x="60" y="35" width="280" height="80" fill="none" stroke="#e2e8f0" stroke-width="5"/><g fill="none" stroke="#fff" stroke-width="3"><polygon points="70,212 330,212 305,125 95,125"/><line x1="200" y1="125" x2="200" y2="212"/></g><circle cx="255" cy="180" r="11" fill="#a3e635"/></svg>
-     <figcaption><b>Screen net padel</b>Pengaman keliling lapangan padel.</figcaption>
-    </figure>
-   </div>
-  </div>
- </section>
+<section id="portofolio" style="background:#eef4e9"><div class="wrap">
+<div class="sec-head"><h2>Portofolio Proyek</h2><p>Foto dan nama proyek asli dari pengalaman kerja PT. Zama Auto Sport. Gunakan filter untuk melihat per jenis lapangan.</p></div>
+<div class="filters">
+<button class="active" data-f="all">Semua</button><button data-f="padel">Padel</button><button data-f="basket">Basket</button><button data-f="multiuse">Multiuse</button><button data-f="mini">Mini Soccer &amp; Futsal</button><button data-f="playground">Playground</button><button data-f="lainnya">Lainnya</button>
+</div>
+<div class="grid" id="projGrid"><article class="card proj" data-cat="mini"><img src="assets/p-futsal-ichtus.jpg" alt="Lapangan Futsal Rumput Sintetis Ichtus School" loading="lazy"><div class="card-body"><span class="tag">Futsal</span><h3>Lapangan Futsal Rumput Sintetis Ichtus School</h3></div></article>
+<article class="card proj" data-cat="playground"><img src="assets/p-playground-cikal.jpg" alt="Play Ground Sekolah Cikal Serpong" loading="lazy"><div class="card-body"><span class="tag">Playground</span><h3>Play Ground Sekolah Cikal Serpong</h3></div></article>
+<article class="card proj" data-cat="basket"><img src="assets/p-basket-ui.jpg" alt="Lapangan Basket Fakultas Teknik Universitas Indonesia" loading="lazy"><div class="card-body"><span class="tag">Basket</span><h3>Lapangan Basket Fakultas Teknik Universitas Indonesia</h3></div></article>
+<article class="card proj" data-cat="multiuse"><img src="assets/p-multiuse-atap-wf.jpg" alt="Pengerjaan Lapangan Multiuse dan Atap Lapangan dengan Tiang Besi WF" loading="lazy"><div class="card-body"><span class="tag">Multiuse</span><h3>Pengerjaan Lapangan Multiuse dan Atap Lapangan dengan Tiang Besi WF</h3></div></article>
+<article class="card proj" data-cat="multiuse"><img src="assets/p-multiuse-insan-rabbany.jpg" alt="Lapangan Multiuse SMP SMA Insan Rabbany" loading="lazy"><div class="card-body"><span class="tag">Multiuse</span><h3>Lapangan Multiuse SMP SMA Insan Rabbany</h3></div></article>
+<article class="card proj" data-cat="multiuse"><img src="assets/p-multiuse-pagar-harmonika.jpg" alt="Pengerjaan Lapangan Multiuse dan Pagar Kawat Harmonika" loading="lazy"><div class="card-body"><span class="tag">Multiuse</span><h3>Pengerjaan Lapangan Multiuse dan Pagar Kawat Harmonika</h3></div></article>
+<article class="card proj" data-cat="multiuse"><img src="assets/p-multiuse-flexypave.jpg" alt="Lapangan Multiuse Flexypave" loading="lazy"><div class="card-body"><span class="tag">Multiuse</span><h3>Lapangan Multiuse Flexypave</h3></div></article>
+<article class="card proj" data-cat="lainnya"><img src="assets/p-pickleball-flexypave.jpg" alt="Lapangan Pickleball Flexypave" loading="lazy"><div class="card-body"><span class="tag">Pickleball</span><h3>Lapangan Pickleball Flexypave</h3></div></article>
+<article class="card proj" data-cat="padel"><img src="assets/p-padel-grage.jpg" alt="Lapangan Padel Grage City Mall" loading="lazy"><div class="card-body"><span class="tag">Padel</span><h3>Lapangan Padel Grage City Mall</h3></div></article>
+<article class="card proj" data-cat="basket"><img src="assets/p-3x3-pagar-harmonika.jpg" alt="Pengerjaan Lapangan 3x3 dan Pagar Kawat Harmonika" loading="lazy"><div class="card-body"><span class="tag">Basket 3x3</span><h3>Pengerjaan Lapangan 3x3 dan Pagar Kawat Harmonika</h3></div></article>
+<article class="card proj" data-cat="padel"><img src="assets/p-padel-jakarta-utara.jpg" alt="Lapangan Padel Jakarta Utara" loading="lazy"><div class="card-body"><span class="tag">Padel</span><h3>Lapangan Padel Jakarta Utara</h3></div></article>
+<article class="card proj" data-cat="basket"><img src="assets/p-persewaan-3x3.jpg" alt="Persewaan Lapangan Basket 3x3" loading="lazy"><div class="card-body"><span class="tag">Basket 3x3</span><h3>Persewaan Lapangan Basket 3x3</h3></div></article>
+<article class="card proj" data-cat="multiuse"><img src="assets/p-multiuse-btb-pluit.jpg" alt="Lapangan Multiuse BTB Pluit" loading="lazy"><div class="card-body"><span class="tag">Multiuse</span><h3>Lapangan Multiuse BTB Pluit</h3></div></article>
+<article class="card proj" data-cat="lainnya"><img src="assets/p-badminton.jpg" alt="Lapangan Badminton" loading="lazy"><div class="card-body"><span class="tag">Badminton</span><h3>Lapangan Badminton</h3></div></article>
+<article class="card proj" data-cat="mini"><img src="assets/p-mini-soccer-1.jpg" alt="Pengerjaan Lapangan Mini Soccer" loading="lazy"><div class="card-body"><span class="tag">Mini Soccer</span><h3>Pengerjaan Lapangan Mini Soccer</h3></div></article>
+<article class="card proj" data-cat="mini"><img src="assets/p-mini-soccer-2.jpg" alt="Pengerjaan Lapangan Mini Soccer" loading="lazy"><div class="card-body"><span class="tag">Mini Soccer</span><h3>Pengerjaan Lapangan Mini Soccer</h3></div></article>
+<article class="card proj" data-cat="padel"><img src="assets/p-padel-seven.jpg" alt="Lapangan Padel Seven Padel" loading="lazy"><div class="card-body"><span class="tag">Padel</span><h3>Lapangan Padel Seven Padel</h3></div></article>
+<article class="card proj" data-cat="padel"><img src="assets/p-padel-umalas.jpg" alt="Lapangan Padel Umalas Bali" loading="lazy"><div class="card-body"><span class="tag">Padel</span><h3>Lapangan Padel Umalas Bali</h3></div></article>
+<article class="card proj" data-cat="basket"><img src="assets/p-3x3-rooftop.jpg" alt="Lapangan 3x3 Rooftop" loading="lazy"><div class="card-body"><span class="tag">Basket 3x3</span><h3>Lapangan 3x3 Rooftop</h3></div></article>
+<article class="card proj" data-cat="basket"><img src="assets/p-basket-vinyl-wood.jpg" alt="Lapangan Basket Vinyl Type Wood" loading="lazy"><div class="card-body"><span class="tag">Basket</span><h3>Lapangan Basket Vinyl Type Wood</h3></div></article></div>
+</div></section>
 
- <section style="padding-top:0">
-  <div class="wrap">
-   <div class="cta-band">
-    <div>
-     <h2>Punya rencana lapangan atau jaring yang perlu diganti?</h2>
-     <p>Ceritakan ukuran area dan kebutuhannya lewat WhatsApp. Kami bantu bahas pilihan material dan susun rincian RAB-nya.</p>
-    </div>
-    <a class="btn" href="https://wa.me/6281295148540?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20ingin%20konsultasi%20fasilitas%20olahraga." target="_blank" rel="noopener">Chat WhatsApp</a>
-   </div>
-  </div>
- </section>
+<section id="katalog"><div class="wrap">
+<div class="sec-head"><h2>Katalog Produk</h2><p>Sebagai supplier aksesoris dan material olahraga, kami menyediakan produk berikut. Klik Admin 1 atau Admin 2 untuk tanya harga dan ketersediaan.</p></div>
+<div class="grid"><article class="card"><img src="assets/k-rumput-sintetis.jpg" alt="Rumput Sintetis" loading="lazy"><div class="card-body"><h3>Rumput Sintetis</h3><p class="muted">Tanya harga &amp; ketersediaan:</p><div class="wa-pair small"><a class="btn wa" href="https://wa.me/6281295148540?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Rumput%20Sintetis." target="_blank" rel="noopener">Chat Admin 1</a><a class="btn wa alt" href="https://wa.me/6289687266695?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Rumput%20Sintetis." target="_blank" rel="noopener">Chat Admin 2</a></div></div></article>
+<article class="card"><img src="assets/k-flooring-interlock.jpg" alt="Flooring Interlock" loading="lazy"><div class="card-body"><h3>Flooring Interlock</h3><p class="muted">Tanya harga &amp; ketersediaan:</p><div class="wa-pair small"><a class="btn wa" href="https://wa.me/6281295148540?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Flooring%20Interlock." target="_blank" rel="noopener">Chat Admin 1</a><a class="btn wa alt" href="https://wa.me/6289687266695?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Flooring%20Interlock." target="_blank" rel="noopener">Chat Admin 2</a></div></div></article>
+<article class="card"><img src="assets/k-elastic-pro.jpg" alt="Interlock Import Elastic Pro" loading="lazy"><div class="card-body"><h3>Interlock Import Elastic Pro</h3><p class="muted">Tanya harga &amp; ketersediaan:</p><div class="wa-pair small"><a class="btn wa" href="https://wa.me/6281295148540?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Interlock%20Import%20Elastic%20Pro." target="_blank" rel="noopener">Chat Admin 1</a><a class="btn wa alt" href="https://wa.me/6289687266695?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Interlock%20Import%20Elastic%20Pro." target="_blank" rel="noopener">Chat Admin 2</a></div></div></article>
+<article class="card"><img src="assets/k-grid-unity-9.jpg" alt="Interlock Import Grid Unity 9" loading="lazy"><div class="card-body"><h3>Interlock Import Grid Unity 9</h3><p class="muted">Tanya harga &amp; ketersediaan:</p><div class="wa-pair small"><a class="btn wa" href="https://wa.me/6281295148540?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Interlock%20Import%20Grid%20Unity%209." target="_blank" rel="noopener">Chat Admin 1</a><a class="btn wa alt" href="https://wa.me/6289687266695?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Interlock%20Import%20Grid%20Unity%209." target="_blank" rel="noopener">Chat Admin 2</a></div></div></article>
+<article class="card"><img src="assets/k-interlock-lokal.jpg" alt="Interlock Lokal" loading="lazy"><div class="card-body"><h3>Interlock Lokal</h3><p class="muted">Tanya harga &amp; ketersediaan:</p><div class="wa-pair small"><a class="btn wa" href="https://wa.me/6281295148540?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Interlock%20Lokal." target="_blank" rel="noopener">Chat Admin 1</a><a class="btn wa alt" href="https://wa.me/6289687266695?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Interlock%20Lokal." target="_blank" rel="noopener">Chat Admin 2</a></div></div></article>
+<article class="card"><img src="assets/k-warna-interlock.jpg" alt="Katalog Warna Lantai Interlock Import" loading="lazy"><div class="card-body"><h3>Katalog Warna Lantai Interlock Import</h3><p class="muted">Tanya harga &amp; ketersediaan:</p><div class="wa-pair small"><a class="btn wa" href="https://wa.me/6281295148540?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Katalog%20Warna%20Lantai%20Interlock%20Import." target="_blank" rel="noopener">Chat Admin 1</a><a class="btn wa alt" href="https://wa.me/6289687266695?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Katalog%20Warna%20Lantai%20Interlock%20Import." target="_blank" rel="noopener">Chat Admin 2</a></div></div></article>
+<article class="card"><img src="assets/k-gawang.jpg" alt="Gawang Mini Soccer dan Futsal" loading="lazy"><div class="card-body"><h3>Gawang Mini Soccer dan Futsal</h3><p class="muted">Tanya harga &amp; ketersediaan:</p><div class="wa-pair small"><a class="btn wa" href="https://wa.me/6281295148540?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Gawang%20Mini%20Soccer%20dan%20Futsal." target="_blank" rel="noopener">Chat Admin 1</a><a class="btn wa alt" href="https://wa.me/6289687266695?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Gawang%20Mini%20Soccer%20dan%20Futsal." target="_blank" rel="noopener">Chat Admin 2</a></div></div></article>
+<article class="card"><img src="assets/k-ring-basket.jpg" alt="Tiang Ring Basket Permanen" loading="lazy"><div class="card-body"><h3>Tiang Ring Basket Permanen</h3><p class="muted">Tanya harga &amp; ketersediaan:</p><div class="wa-pair small"><a class="btn wa" href="https://wa.me/6281295148540?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Tiang%20Ring%20Basket%20Permanen." target="_blank" rel="noopener">Chat Admin 1</a><a class="btn wa alt" href="https://wa.me/6289687266695?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Tiang%20Ring%20Basket%20Permanen." target="_blank" rel="noopener">Chat Admin 2</a></div></div></article>
+<article class="card"><img src="assets/k-vinyl-badminton.jpg" alt="Vinyl Badminton" loading="lazy"><div class="card-body"><h3>Vinyl Badminton</h3><p class="muted">Tanya harga &amp; ketersediaan:</p><div class="wa-pair small"><a class="btn wa" href="https://wa.me/6281295148540?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Vinyl%20Badminton." target="_blank" rel="noopener">Chat Admin 1</a><a class="btn wa alt" href="https://wa.me/6289687266695?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Vinyl%20Badminton." target="_blank" rel="noopener">Chat Admin 2</a></div></div></article>
+<article class="card"><img src="assets/k-basket-mini-rumahan.jpg" alt="Lapangan Basket Mini Rumahan" loading="lazy"><div class="card-body"><h3>Lapangan Basket Mini Rumahan</h3><p class="muted">Tanya harga &amp; ketersediaan:</p><div class="wa-pair small"><a class="btn wa" href="https://wa.me/6281295148540?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Lapangan%20Basket%20Mini%20Rumahan." target="_blank" rel="noopener">Chat Admin 1</a><a class="btn wa alt" href="https://wa.me/6289687266695?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Lapangan%20Basket%20Mini%20Rumahan." target="_blank" rel="noopener">Chat Admin 2</a></div></div></article>
+<article class="card"><img src="assets/k-epdm.jpg" alt="EPDM Rubber Playground" loading="lazy"><div class="card-body"><h3>EPDM Rubber Playground</h3><p class="muted">Tanya harga &amp; ketersediaan:</p><div class="wa-pair small"><a class="btn wa" href="https://wa.me/6281295148540?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20EPDM%20Rubber%20Playground." target="_blank" rel="noopener">Chat Admin 1</a><a class="btn wa alt" href="https://wa.me/6289687266695?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20EPDM%20Rubber%20Playground." target="_blank" rel="noopener">Chat Admin 2</a></div></div></article>
+<article class="card"><img src="assets/k-playground.jpg" alt="Playground" loading="lazy"><div class="card-body"><h3>Playground</h3><p class="muted">Tanya harga &amp; ketersediaan:</p><div class="wa-pair small"><a class="btn wa" href="https://wa.me/6281295148540?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Playground." target="_blank" rel="noopener">Chat Admin 1</a><a class="btn wa alt" href="https://wa.me/6289687266695?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Playground." target="_blank" rel="noopener">Chat Admin 2</a></div></div></article>
+<article class="card"><img src="assets/k-aneka-playground.jpg" alt="Aneka Playground" loading="lazy"><div class="card-body"><h3>Aneka Playground</h3><p class="muted">Tanya harga &amp; ketersediaan:</p><div class="wa-pair small"><a class="btn wa" href="https://wa.me/6281295148540?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Aneka%20Playground." target="_blank" rel="noopener">Chat Admin 1</a><a class="btn wa alt" href="https://wa.me/6289687266695?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20tanya%20harga%20Aneka%20Playground." target="_blank" rel="noopener">Chat Admin 2</a></div></div></article>
+</div>
+</div></section>
 
- <section id="kontak" style="padding-top:0">
-  <div class="wrap">
-   <div class="sec-head">
-    <span class="eyebrow">Kontak</span>
-    <h2>Hubungi PT. Zama Auto Sport</h2>
-   </div>
-   <div class="contact-grid">
-    <div class="contact-card"><h3>📍 Alamat</h3><p>Ruko Verbena, Jl. Boulevard Grand Depok City Blok B No. 09, Kel. Tirtajaya, Kec. Sukmajaya, Kota Depok, Jawa Barat 16412</p></div>
-    <div class="contact-card"><h3>📞 Telepon &amp; WhatsApp</h3><p>Telp: <a href="tel:+622127619452">021-27619452</a><br>HP/WhatsApp: <a href="https://wa.me/6281295148540" target="_blank" rel="noopener">0812-9514-8540</a></p></div>
-    <div class="contact-card"><h3>✉️ Email</h3><p><a href="mailto:zamaautosport@gmail.com">zamaautosport@gmail.com</a></p></div>
-   </div>
-  </div>
- </section>
-</main>
+<section id="tentang" class="about"><div class="wrap">
+<div class="sec-head"><h2>Tentang Kami</h2><p>PT. Zama Auto Sport adalah penyedia solusi konstruksi pembangunan dan renovasi lapangan olahraga yang mendukung perkembangan atlet, komunitas, dan masyarakat umum, dengan standar internasional dan regulasi yang berlaku.</p></div>
+<div class="cols">
+<div class="panel"><h3>Visi</h3><p>Menjadi perusahaan konstruksi lapangan olahraga yang tangguh dan terpercaya, mendukung perkembangan olahraga di Indonesia dengan fasilitas berkualitas tinggi, inovatif, dan berkelanjutan.</p></div>
+<div class="panel"><h3>Misi</h3><ul><li>Membangun dan meremajakan lapangan olahraga berstandar internasional.</li><li>Mengutamakan kualitas, keamanan, dan ketepatan waktu.</li><li>Menyediakan konsultasi dan pemeliharaan berkelanjutan.</li><li>Meningkatkan akses dan partisipasi masyarakat dalam olahraga.</li></ul></div>
+<div class="panel"><h3>Strategi Perusahaan</h3><ul><li>Inovasi konstruksi dan desain dengan material berkualitas.</li><li>Peningkatan kualitas dan manajemen proyek.</li><li>Kemitraan strategis dengan pemasok dan lembaga olahraga.</li><li>Layanan purna jual dan pemeliharaan jangka panjang.</li></ul></div>
+<div class="panel"><h3>Kebijakan Mutu &amp; K3</h3><ul><li>Kualitas di setiap tahap proyek, fokus kepuasan klien dan perbaikan berkelanjutan.</li><li>Kepatuhan regulasi K3 dan pengelolaan risiko di lokasi proyek.</li><li>Pelatihan keselamatan dan penggunaan APD.</li><li>Pengawasan K3 berkala dan prosedur tanggap darurat.</li></ul></div>
+</div>
+<p style="margin-top:24px"><strong>Legalitas:</strong> PT. Zama Auto Sport — NIB 0411240024386. Bidang usaha: Konstruksi Bangunan Sipil Fasilitas Olah Raga dan Pengadaan Aksesoris Olahraga.</p>
+</div></section>
 
-<footer>
- <div class="wrap">
-  <div><b>PT. ZAMA AUTO SPORT</b> — Sport Contractor &amp; Supplier</div>
-  <div>Ruko Verbena, Jl. Boulevard Grand Depok City Blok B No. 09, Kel. Tirtajaya, Kec. Sukmajaya, Kota Depok, Jawa Barat 16412 · Telp 021-27619452 · WhatsApp 0812-9514-8540 · zamaautosport@gmail.com</div>
-  <div>Gambar pada halaman ini adalah ilustrasi jenis pekerjaan.</div>
- </div>
-</footer>
-<a class="wa-float" href="https://wa.me/6281295148540?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20ingin%20konsultasi%20fasilitas%20olahraga." target="_blank" rel="noopener">💬 WhatsApp</a>
-</body>
-</html>
+<section><div class="wrap">
+<div class="sec-head"><h2>Cara Kerja Kami</h2><p>Alur pengerjaan yang jelas dari awal sampai lapangan siap dipakai.</p></div>
+<div class="process">
+<div class="step"><b class="num">1</b><h3>Konsultasi &amp; Survei</h3><p>Diskusi kebutuhan, jenis lapangan, dan kondisi lokasi.</p></div>
+<div class="step"><b class="num">2</b><h3>Desain &amp; RAB</h3><p>Usulan desain, pemilihan bahan, dan rincian anggaran per item.</p></div>
+<div class="step"><b class="num">3</b><h3>Pengerjaan</h3><p>Pelaksanaan dengan pengawasan kualitas dan K3 di lokasi.</p></div>
+<div class="step"><b class="num">4</b><h3>Serah Terima &amp; Pemeliharaan</h3><p>Lapangan diserahkan siap pakai, dengan layanan pemeliharaan jangka panjang.</p></div>
+</div></div></section>
+
+<section id="kontak" style="padding-top:0"><div class="wrap"><div class="contact">
+<h2>Hubungi Kami</h2>
+<p><strong>PT. Zama Auto Sport</strong><br>Ruko Verbena, Jl. Boulevard Grand Depok City Blok B No. 09, Kel. Tirtajaya, Kec. Sukmajaya, Kota Depok, Jawa Barat 16412<br>Telepon: <a href="tel:+622127619452">021-27619452</a><br>Email: <a href="mailto:zamaautosport@gmail.com">zamaautosport@gmail.com</a></p>
+<div class="admins">
+<div class="admin"><strong>Admin 1</strong><br>WhatsApp 0812-9514-8540<br><a class="btn wa" href="https://wa.me/6281295148540?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20konsultasi%20pembuatan/renovasi%20lapangan%20olahraga." target="_blank" rel="noopener">Chat Admin 1</a></div>
+<div class="admin"><strong>Admin 2</strong><br>WhatsApp 0896-8726-6695<br><a class="btn wa" href="https://wa.me/6289687266695?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20konsultasi%20pembuatan/renovasi%20lapangan%20olahraga." target="_blank" rel="noopener">Chat Admin 2</a></div>
+</div>
+</div></div></section>
+
+<footer><div class="wrap">
+<div><strong>PT. Zama Auto Sport</strong><br>Sport Contractor and Supplier</div>
+<div>Ruko Verbena, Jl. Boulevard Grand Depok City Blok B No. 09, Depok 16412<br>021-27619452 • zamaautosport@gmail.com</div>
+<div>Admin 1: 0812-9514-8540<br>Admin 2: 0896-8726-6695</div>
+</div></footer>
+
+<div class="float-wa">
+<a href="https://wa.me/6281295148540?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20konsultasi%20pembuatan/renovasi%20lapangan%20olahraga." target="_blank" rel="noopener">WA Admin 1</a>
+<a class="alt" href="https://wa.me/6289687266695?text=Halo%20PT.%20Zama%20Auto%20Sport%2C%20saya%20mau%20konsultasi%20pembuatan/renovasi%20lapangan%20olahraga." target="_blank" rel="noopener">WA Admin 2</a>
+</div>
+<script>
+document.querySelectorAll('.filters button').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('.filters button').forEach(function(x){x.classList.remove('active')});b.classList.add('active');
+var f=b.dataset.f;document.querySelectorAll('#projGrid .proj').forEach(function(c){c.style.display=(f==='all'||c.dataset.cat===f)?'':'none'});
+})});
+</script>
+</body></html>
